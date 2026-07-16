@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Quản lý Giải Vô địch Vovinam",
+  "description": "Hệ thống quản lý, tổ chức thi đấu và điều hành các hoạt động sự kiện Giải vô địch Vovinam",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
